@@ -1,1 +1,6 @@
-/* Global styles */
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; }
+button, input { font: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #b6cc82; outline-offset: 3px; }
