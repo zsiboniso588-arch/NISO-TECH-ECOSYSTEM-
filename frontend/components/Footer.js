@@ -1,3 +1,3 @@
 export default function Footer() {
-  return <footer>&copy; 2025 NISO Hub</footer>;
+  return <footer className="site-footer"><span>© NISO Hub</span><span>Made for a more focused workspace.</span></footer>;
 }
